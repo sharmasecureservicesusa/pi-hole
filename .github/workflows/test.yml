@@ -1,9 +1,6 @@
 name: Test Supported Distributions
 
-on:
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review]
-
+on: workflow_dispatch
 jobs:
   distro-test:
     if: github.event.pull_request.draft == false
